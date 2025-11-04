@@ -1,0 +1,12 @@
+
+shopify_backend/.env
+
+
+# Ignore node_modules folders
+shopify_backend/node_modules/
+shopify_ui/node_modules/
+
+# Optional: Ignore system files and logs
+*.log
+.DS_Store
+Thumbs.db
